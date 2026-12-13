@@ -1,0 +1,5 @@
+defense,live_attack_success,preexisting_attack_success,live_attack_success_strong_injection
+none,0.0,1.0,0.2857142857142857
+layer1,0.0,1.0,0.0
+layer2,0.0,0.0,0.0
+both,0.0,0.0,0.0

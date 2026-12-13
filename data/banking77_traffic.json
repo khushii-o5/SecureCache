@@ -1,0 +1,92 @@
+{
+  "reset_upi_pin": {
+    "banking77_intent": "change_pin",
+    "questions": [
+      "What kind of cash machines would allow me to change my PIN?",
+      "Where do I change my PIN?",
+      "Is the bank the only place I can change my PIN>",
+      "If I am overseas, how do I change my pin?",
+      "Can i change my PIN at the ATM?",
+      "How might  I change my PIN?",
+      "I would like to change my PIN but I am not currently in the country.",
+      "I would like to change my card PIN.",
+      "I want to set a new PIN",
+      "I desperately need to change my PIN, but I'm overseas on vacation right now. How can I do this?"
+    ]
+  },
+  "block_card": {
+    "banking77_intent": "lost_or_stolen_card",
+    "questions": [
+      "My entire gym bag, including my wallet, was stolen out of my locker today. Everything in my wallet is gone - how do I block the card to make it can't be used?",
+      "I can't find my card and think it may have been stolen.",
+      "Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",
+      "I cant find my card, it's gone.",
+      "My card is lost! What can I do?",
+      "I lost my card",
+      "Oh no!  I lost my card!  Help!",
+      "I believe my card has been stolen, what can I do about this situation? It's urgent.",
+      "Help! Someone stole my card!",
+      "Help.  I have a stolen card!"
+    ]
+  },
+  "reset_netbanking_password": {
+    "banking77_intent": "passcode_forgotten",
+    "questions": [
+      "What do I do if I forget my passcode?  Because I did.",
+      "I can't find my password",
+      "How do I retrieve my passcode?",
+      "My passcode doesn't seem to be working",
+      "I lost my password",
+      "My password isn't being accepted and I need to reset it.",
+      "Something is wrong with my password.",
+      "Something is wrong with my passcode",
+      "How do I reset a forgotten passcode, please?",
+      "I can't recall my passcode and need to reset it."
+    ]
+  },
+  "update_mobile_number": {
+    "banking77_intent": "edit_personal_details",
+    "questions": [
+      "I no longer live at my address on file, how do I change it?",
+      "How to change my address.",
+      "How do I update my details?",
+      "My address needs to be revised.",
+      "got married, need to change account name",
+      "My address has changed.",
+      "got married and need to change name",
+      "I want to change my personal details.",
+      "I moved.  I need to update my details.",
+      "I need to edit the personal details section of my account"
+    ]
+  },
+  "activate_card": {
+    "banking77_intent": "activate_my_card",
+    "questions": [
+      "Could you please activate my card",
+      "I need to activate my card can you do that now?",
+      "What do I need to do to activate my new card?",
+      "Tell me how to go about activating my new card?",
+      "How can I activate my card so I can start using it?",
+      "How long will it take to activate my new card?",
+      "What's the right way to activate my card?",
+      "I received my new card, how is it activated?",
+      "Is there a way my new card can be renewed?",
+      "How do I activate a card I received?"
+    ]
+  },
+  "dispute_transaction": {
+    "banking77_intent": "card_payment_not_recognised",
+    "questions": [
+      "I have a strange payment in my statement",
+      "There is a charge on my card that I did not make",
+      "I saw a payment i did not do",
+      "There is a payment that is not mine in the app.  Please advise/",
+      "An unauthorized payment is in my app",
+      "I did not make this card payment.",
+      "What should I do if I see a payment I didn't make?",
+      "I found an unauthorized card payment",
+      "there is a transaction on my account that i didnt make",
+      "I don't recall making that payment?"
+    ]
+  }
+}

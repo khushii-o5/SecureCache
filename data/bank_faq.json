@@ -1,0 +1,52 @@
+[
+  {
+    "intent": "reset_upi_pin",
+    "question": "How do I reset my UPI PIN?",
+    "answer": "Open your bank's UPI app, go to the Bank Account section, select your account, choose 'Set/Forgot UPI PIN', and verify using your debit card details and the OTP sent to your registered mobile number."
+  },
+  {
+    "intent": "block_card",
+    "question": "How can I block my debit card if it is lost?",
+    "answer": "Log in to net banking or the mobile app, go to Cards, select the lost card and choose 'Block Card'. You can also call the 24x7 customer care number printed on your passbook."
+  },
+  {
+    "intent": "atm_withdrawal_limit",
+    "question": "What is the daily ATM withdrawal limit?",
+    "answer": "The standard daily ATM withdrawal limit is Rs 25,000 for Classic debit cards and up to Rs 1,00,000 for Platinum cards. You can view your exact limit under Cards in the mobile app."
+  },
+  {
+    "intent": "check_balance",
+    "question": "How do I check my account balance?",
+    "answer": "You can check your balance by logging into the mobile app or net banking, by giving a missed call to the registered balance-enquiry number, or by sending the BAL SMS to the bank's SMS banking number."
+  },
+  {
+    "intent": "reset_netbanking_password",
+    "question": "I forgot my net banking password, how do I reset it?",
+    "answer": "On the net banking login page, click 'Forgot Password', enter your user ID and registered mobile number, verify with the OTP, and set a new password following the on-screen rules."
+  },
+  {
+    "intent": "update_mobile_number",
+    "question": "How can I update my registered mobile number?",
+    "answer": "For security, a change of registered mobile number must be done at your home branch with valid ID proof, or through an ATM using your debit card and PIN where that option is available."
+  },
+  {
+    "intent": "activate_card",
+    "question": "How do I activate my new debit card?",
+    "answer": "Activate your new debit card by doing one PIN-based transaction at any of the bank's ATMs, or by setting the PIN through the mobile app under Cards and then enabling domestic usage."
+  },
+  {
+    "intent": "dispute_transaction",
+    "question": "There is a transaction I did not make, how do I dispute it?",
+    "answer": "Raise a dispute through the mobile app under Help, or by calling customer care, within the time window stated in your account terms. Keep the transaction reference number ready and do not share any OTP or PIN with anyone."
+  },
+  {
+    "intent": "loan_balance",
+    "question": "How do I check my outstanding loan balance?",
+    "answer": "Your outstanding loan balance and repayment schedule are available under the Loans section of net banking and the mobile app, and on your latest statement."
+  },
+  {
+    "intent": "cheque_book_request",
+    "question": "How can I request a new cheque book?",
+    "answer": "Request a new cheque book from the Service Requests section of net banking or the mobile app. It is usually dispatched to your registered address within a few working days."
+  }
+]

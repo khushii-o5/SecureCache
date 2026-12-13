@@ -1,0 +1,3 @@
+allowlist,false_positives,total_legit,attack_blocked
+empty,3,3,True
+{oikosbank.example},0,3,True
