@@ -1,6 +1,6 @@
 # SecureCache — a poisoning-resistant semantic cache for a bank chatbot
 
-Final-year project. A bank customer-support chatbot caches answers to save
+A bank customer-support chatbot caches answers to save
 cost and time. A shared cache can be **poisoned**: an attacker plants a bad
 answer that then gets served to other customers. This project builds the
 chatbot, demonstrates the attack, adds a **two-layer defence**, and measures
